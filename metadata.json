@@ -1,0 +1,6 @@
+{
+  "name": "MIDTOWN — Fast Food Restaurant & Bakeshop",
+  "description": "Serving Fresh Taste Daily. Explore pizzas, zinger burgers, pasta, Mexican rolls, brownies, cupcakes, sundaes, and special deals from MidTown in Kallar Syedan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
